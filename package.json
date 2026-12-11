@@ -1,11 +1,18 @@
 {
   "name": "n8n-nodes-sendblue",
   "version": "0.1.0",
-  "description": "Send messages and read message history, delivery status, and sending lines with Sendblue.",
+  "description": "Official Sendblue n8n node for iMessage, RCS, and SMS text messaging: send texts, read message history, check delivery status, and list sending lines.",
   "license": "MIT",
   "homepage": "https://github.com/sendblue-api/n8n-nodes-sendblue",
   "keywords": [
-    "n8n-community-node-package"
+    "n8n-community-node-package",
+    "sendblue",
+    "imessage",
+    "rcs",
+    "sms",
+    "text-messaging",
+    "texting",
+    "messaging"
   ],
   "author": {
     "name": "Sendblue",
