@@ -1,6 +1,6 @@
 # n8n-nodes-sendblue
 
-Official Sendblue community node for n8n. Send one-to-one text messages and read recent messages, delivery status, and sending line state.
+Official Sendblue community node for n8n. Send and receive **iMessage, RCS, and SMS text messages**, and read recent message history, delivery status, and sending line state.
 
 ## Installation
 
