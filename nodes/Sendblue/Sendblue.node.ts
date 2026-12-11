@@ -5,7 +5,7 @@ export class Sendblue implements INodeType {
   description: INodeTypeDescription = {
     displayName: 'Sendblue', name: 'sendblue', icon: 'file:sendblue.svg', group: ['transform'], version: 1,
     subtitle: '={{$parameter["operation"]}}',
-    description: 'Send messages and read history, delivery status, and sending lines',
+    description: 'Send iMessage, RCS, and SMS text messages and read history, delivery status, and sending lines',
     defaults: { name: 'Sendblue' }, inputs: [NodeConnectionTypes.Main], outputs: [NodeConnectionTypes.Main], usableAsTool: true,
     credentials: [{ name: 'sendblueApi', required: true }],
     properties: [
