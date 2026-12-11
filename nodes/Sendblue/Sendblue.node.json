@@ -16,5 +16,13 @@
         "url": "https://github.com/sendblue-api/n8n-nodes-sendblue#readme"
       }
     ]
-  }
+  },
+  "alias": [
+    "iMessage",
+    "RCS",
+    "SMS",
+    "Text Messaging",
+    "Text",
+    "Sendblue"
+  ]
 }
